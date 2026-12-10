@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "mycena-interrupta",
+  "domain": "biosphere",
+  "work_packet": "TW-27",
+  "entity_iri": "https://ecopunk.org/entity/taxa/mycena-interrupta",
+  "entry_source": "source/mycena-interrupta.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

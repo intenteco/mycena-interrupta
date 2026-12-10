@@ -1,0 +1,23 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/mycena-interrupta> a eco:FungalSpecimen ;
+    dct:title "Pixies Parasol" ;
+    dwc:scientificName "Mycena interrupta" ;
+    dwc:vernacularName "Pixie's parasol" ;
+    dwc:kingdom "Fungi" ;
+    dwc:order "Agaricales" ;
+    dwc:family "Mycenaceae" ;
+    eco:bodyPlan "fungus" ;
+    eco:adultHeightM "0.04"^^xsd:decimal ;
+    eco:adultMassKg "0.0015"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:subterraneanNetwork true ;
+    eco:nonViolent true ;
+    eco:wavelengthNm "490.0"^^xsd:decimal ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/mycena-interrupta#socket_root_or_mycelium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/mycena-interrupta#socket_pollinator_or_substrate> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/mycena-interrupta#socket_inflorescence_or_cap> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/mycena-interrupta#socket_inspect> .
