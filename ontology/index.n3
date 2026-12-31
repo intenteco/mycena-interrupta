@@ -1,6 +1,13 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/mycena-interrupta> a eco:FungalSpecimen ;
-    dct:title "Pixies Parasol" ;
-    eco:primaryTaxon <https://ecopunk.org/entity/taxa/mycena-interrupta#taxon> .
+taxon:mycena-interrupta-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Mycena interrupta (Berk.) Sacc. Package Index"@en ;
+    dct:subject taxon:mycena-interrupta ;
+    q42:bundlePath "dist/mycena-interrupta.hmc" ;
+    q42:primaryContainer "dist/mycena-interrupta-pbr.10d" ;
+    q42:impostorAtlas "dist/mycena-interrupta.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .
