@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 221568,
-    "path": "\\/?/<workspace>/eco-intent/mycena-interrupta/dist/mycena-interrupta.10d",
-    "sha256": "5fc392060e9a100a565808226c9945bd54b4d9bfd85fcb794225d5e5940bb992"
+    "bytes": 248704,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\mycena-interrupta\\subd\\export\\mycena-interrupta-pbr.10d",
+    "sha256": "0036bf5e8f54843b64674d7215d0e7ab43521e3d9ab8db270810572888d571bf"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 165614,
+      "bytes": 4947235,
       "camera_distance_applied": 0.20852334797382355,
       "camera_distance_requested": 0.20852334797382355,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "5d6b203ab1755ed7709110b38339ac81ed5e089dceb34386aa50ef68e66334a1",
+      "sha256": "8fc97e4abd126c7b782fda42d36e9120fdf06cdd712253b6a48cbbfc625150fa",
       "width": 2048
     },
     {
-      "bytes": 186696,
+      "bytes": 4882364,
       "camera_distance_applied": 0.20852334797382355,
       "camera_distance_requested": 0.20852334797382355,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "48da07a43225875e1275a22be5d15a5aa96e221386ed41ba3bc4752b74425090",
+      "sha256": "4bd2a892e65f6333e0b68eacda0b3f91db15edb3c856428c2c4d9d8cbed7b594",
       "width": 2048
     },
     {
-      "bytes": 175046,
+      "bytes": 4936953,
       "camera_distance_applied": 0.20852334797382355,
       "camera_distance_requested": 0.20852334797382355,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c4d6fef1cdf10239fb633be6d605ae8f7fb431a701c31959aebf85979512b6a1",
+      "sha256": "b3bd4e5a2e55cd5971c23c91b68e7375008d04b6a0a9876daebe9deec9c79804",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-27",
-  "slug": "mycena-interrupta",
-  "inspected_by_generator": false
+  ]
 }
