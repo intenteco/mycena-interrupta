@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1334592,
-    "path": "\\\\?\\C:\\github\\eco-intent\\mycena-interrupta\\dist\\mycena-interrupta-pbr.10d",
+    "path": "mycena-interrupta/dist/mycena-interrupta-pbr.10d",
     "sha256": "b1f5ba9c5371d197e1221caf0b9efe77df2847ef860810d6dc9252f8bb580eb0"
   },
   "textures": {
     "asset_key": "outputs/mycena-interrupta-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\mycena-interrupta\\dist\\mycena-interrupta.hmc",
+    "hmc_path": "mycena-interrupta/dist/mycena-interrupta.hmc",
     "hmc_sha256": "184ffa0ec9ae59d7229f6223b42ebbf4c4c8a5452ec1025d09b97d27d2bee983",
     "requested": 2,
     "resident": 2
