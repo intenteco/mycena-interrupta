@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 4.248469352722168,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1334592,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_mycena-interrupta_a4yvwjth\\mycena-interrupta-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\mycena-interrupta\\dist\\mycena-interrupta-pbr.10d",
     "sha256": "b1f5ba9c5371d197e1221caf0b9efe77df2847ef860810d6dc9252f8bb580eb0"
   },
   "textures": {
     "asset_key": "outputs/mycena-interrupta-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_mycena-interrupta_a4yvwjth\\stage\\mycena-interrupta.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\mycena-interrupta\\dist\\mycena-interrupta.hmc",
     "hmc_sha256": "184ffa0ec9ae59d7229f6223b42ebbf4c4c8a5452ec1025d09b97d27d2bee983",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4772678,
+      "bytes": 683000,
       "camera_distance_applied": 4.248469352722168,
       "camera_distance_requested": 4.248469352722168,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "30383067995b6db5e03af4ba2f2c7eeacaea3ac71e4f1c38391e197c3d864845",
-      "width": 2048
+      "height": 768,
+      "sha256": "0816e2eb477b28604ea213f16077cd7121a370f0bf97d9960a99b3457f508539",
+      "width": 768
     },
     {
-      "bytes": 4762965,
+      "bytes": 680520,
       "camera_distance_applied": 4.248469352722168,
       "camera_distance_requested": 4.248469352722168,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "6c870ecb4b915ae398b57c2d904a804cfd76b669a3bf10abea3ec881b9230387",
-      "width": 2048
+      "height": 768,
+      "sha256": "bb7bd0b333d5f9dfaadc3629763bc0493ab581b9cb2d003f7d0ee618e0b53b3d",
+      "width": 768
     },
     {
-      "bytes": 4791014,
+      "bytes": 686026,
       "camera_distance_applied": 4.248469352722168,
       "camera_distance_requested": 4.248469352722168,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "dd7024c0dc5b1d540e758cd7348e1693e8da4fe3005e6dd3e685cb767ef2fc3c",
-      "width": 2048
+      "height": 768,
+      "sha256": "b92353e65295ad75f1f2df6d699bba34adba6304fff1e95ddcb2bda9c1e030a3",
+      "width": 768
     }
   ]
 }
